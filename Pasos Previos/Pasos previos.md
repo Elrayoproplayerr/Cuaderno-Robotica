@@ -191,6 +191,9 @@ El diodo se conecta al pin nueve con una resistencia en serie.
 
 
 # Reto 10-  
+<img width="782" height="478" alt="image" src="https://github.com/user-attachments/assets/c964a76b-f61c-47dd-a666-daa4b732a6b7" />
+
+
 
 <img width="305" height="341" alt="image" src="https://github.com/user-attachments/assets/6a2c1007-c53a-4704-8b55-bc48f96e4b3f" />
 
