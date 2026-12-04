@@ -215,7 +215,7 @@ El montaje
 
 <img width="346" height="318" alt="image" src="https://github.com/user-attachments/assets/5ba34444-ecfd-4e3b-89ed-e83ab15716dc" />
 
-
+# Reto 12:
 
 
 
