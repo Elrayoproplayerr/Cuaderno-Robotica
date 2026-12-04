@@ -190,17 +190,27 @@ El diodo se conecta al pin nueve con una resistencia en serie.
 <img width="397" height="468" alt="image" src="https://github.com/user-attachments/assets/dc3a1611-4526-4a8a-98ef-77903075c1f0" />
 
 
-# Reto 10-  
+
+
+# Reto 10: Servomotor-Funcion"for"
+Este es el primer reto con el servomotor. Este servirá para entrarnos en su funcionamiento, uso y programación.
+
+Un servomotor es un componente que se parece mucho a un motor normal. Pero tiene una clara diferencia, el giro. Un motor tiene un giro 360º y continuo (Puede girar indefiinidamente). Sin embargo, un servomotor, tiene un tope hasta cierto grado, se puede mover hasta cierta amplitud, en el caso de los que usaremos es de 180º.
+En la programación también es distinto. En un motor le dices que se mueva, ya sea para adelante o para atrás. En un servo motor le dices que se ponga en una posición, desde 0º a 180º en mi caso, y el servo va a esa posición y cuando está en ella se para hasta nueva orden.
+
+## Montaje
+El montaje
+
 <img width="782" height="478" alt="image" src="https://github.com/user-attachments/assets/c964a76b-f61c-47dd-a666-daa4b732a6b7" />
 
 
+<p align="center">
+<img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/db3f24ae2a7ea1016e70a538b6173bf5295ac7ed/Pasos%20Previos/Im%C3%A1genes/Codigo%20reto%209.PNG" />
+</p>
 
-<img width="305" height="341" alt="image" src="https://github.com/user-attachments/assets/6a2c1007-c53a-4704-8b55-bc48f96e4b3f" />
+# Reto 11:
 
-
-
-
-
+<img width="547" height="482" alt="image" src="https://github.com/user-attachments/assets/41c35128-b08a-4e95-896e-6a9ca0960178" />
 
 
 
