@@ -213,6 +213,8 @@ El montaje
 <img width="547" height="482" alt="image" src="https://github.com/user-attachments/assets/41c35128-b08a-4e95-896e-6a9ca0960178" />
 
 
+<img width="346" height="318" alt="image" src="https://github.com/user-attachments/assets/5ba34444-ecfd-4e3b-89ed-e83ab15716dc" />
+
 
 
 
