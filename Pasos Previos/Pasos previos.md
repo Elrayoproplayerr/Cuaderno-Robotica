@@ -179,8 +179,90 @@ El diodo se conecta al pin nueve con una resistencia en serie.
 <img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/37532323-4229-46a4-b84b-57dbb4580bff" />
 
 
+# Reto 7: Ultrasonidos-distancia
+Este reto debe de tener dos diodos que se vayan apagando y encendiendo según la distancia que marque el ultrasonido. Cuanto más cerca más luminosidad y cuanto más lejos menos luminosidad.
+
+
+## Montaje
+Este montaje es el mismo de antes solo que hemos añadido un diodo al circuito en el pin 10.
+
+<p align="center">
+<img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/7bae8ecf42b98c050ae1bfdcd334f86fdbedc277/Pasos%20Previos/Im%C3%A1genes/Montake%207.jpeg" />
+</p>
+
+## Programa
+Este programa empieza similar al anterior, la biblioteca y las variables para el ultrasonidos, pero añadimos una más para controlar la luminosidad de los leds que la he llamade "led".
+
+Diagrama de flujo explicativo:
+
+<p align="center">
+<img alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/29d1190d585b26c62be0ca4db590b46484405a90/Pasos%20Previos/Im%C3%A1genes/DiagramaReto7.png" />
+</p>
+
+En el "setup" denominamos los pines de los diodos y el trigger como "OUTPUT" y el echo como "INPUT", igual que en el reto anterior.
+
+Y por último, en el "loop", mapeamos los datos de los ultrasonidos (de 0cm-250cm) a los de los diodos (de 0-255), y metemos lo obtenido en la variable led. En este caso podríamos quitar el mapeo y asumir el error de esos 5 valores de diferencia, pero para hacerlo más profesional lo hemos hecho así. Después le adjudicamos a los leds el valor del mapeo y ponemos un breve delay.
+
+<p align="center">
+<img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/2050e962dcdce6569861bf43aeb6c1295ea283a4/Pasos%20Previos/Im%C3%A1genes/C%C3%B3digo%207.PNG" />
+</p>
+
+## Resultado
+Conforme más se acerca la mano más se ilumina y biceversa.
+
+| Vídeo explicativo |
+|----------|
+| [![](https://img.youtube.com/vi/L941nMJFVLo/0.jpg)](https://www.youtube.com/watch?v=L941nMJFVLo) |
+
+
+# Reto 8: Ultrasonido-potenciómetro
+Este reto es el mismo que el reto 6, pero ahora el límite al que se enciende el diodo se controla con un potenciómetro, se puede aumentar y disminuir.
+
+
+## Montaje
+El montaje es el mismo que en el anterior, pero ahora se le añade una línea más que tiene un potenciómetro, con GND, 5V y la patilla del medio al pin A0 (en este caso).
+
+<p align="center">
+<img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/ac9f1b17eb352230986d8af4ece8cb7a40ba5113/Pasos%20Previos/Im%C3%A1genes/Montaje8.jpeg" />
+</p>
+
+## Programa
+Este programa es similar al del reto 6, pero se hace un mapeo del potenciómetro al límite del diodo.
+
+Diagrama de flujo explicativo:
+
+<p align="center">
+<img alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/29d1190d585b26c62be0ca4db590b46484405a90/Pasos%20Previos/Im%C3%A1genes/DiagramaReto8.png" />
+</p>
+
+Empezamos con la biblioteca de los ultrasonidos, la variable "Ultrasonic" y las variables trigger y echo. Añado una variable "pot" para medir el potenciómetro y "límite" para modificar el límite de los diodos.
+
+En el "setup" tenemos lo mismo que en el reto anterior. Denominar "OUTPUT" o "INPUT" los diodos y el trigger y echo del ultrasonidos.
+
+Y en el "loop" empezamos midiendo el potenciómetro, que está en el pin A0. Y con esto medido, mapeamos el valor de esta variable, con valores de 0 a 1023, y lo transformamos en valores de 0 a 50, que son los centímetros que está midiendo el ultrasonidos. Y le ponemos 50 en vez de 250 por comodidad y no tener que levantarse y alejarse dos metros para hacer una prueba. Ahora, le ponemos el nuevo límite adjudicado al "if" que he explicado en el reto 6 y hará que se enciendan los diodos cuando traspase el límite que se haya puesto y se apagarán cuando no lo supere. Lo hemos hecho con 2 diodos porque lo teníamos así del reto anterior, pero solo se necesitaba uno.
+
+<p align="center">
+<img width="300" height="420" alt="download" src="https://github.com/Alexus8650/Robotica-26-27-4ESO/blob/ac9f1b17eb352230986d8af4ece8cb7a40ba5113/Pasos%20Previos/Im%C3%A1genes/codigo%208.PNG" />
+</p>
+
+## Resultado
+En este vídeo podemos ver que juego con el límite moviendo el potenciómetro y luego voy hacercando la mano hasta que se encienden los diodos al altravesar el límite.
+
+| Vídeo explicativo |
+|----------|
+| [![](https://img.youtube.com/vi/AflhOGCzDOw/0.jpg)](https://www.youtube.com/watch?v=AflhOGCzDOw) |
+
 
 # Reto 9-SERVO MOTOR_BASICS
+Este es el primer reto con el servomotor. Este reto servirá para entrarnos en su funcionamiento, uso y programación.
+
+Un servomotor es un componente que se parece mucho a un motor normal. Pero tiene una clara diferencia, el giro. Un motor tiene un giro 360º y continuo (Puede girar indefiinidamente). Sin embargo, un servomotor, tiene un tope hasta cierto grado, se puede mover hasta cierta amplitud, en el caso de los que usaremos es de 180º.
+En la programación también es distinto. En un motor le dices que se mueva, ya sea para adelante o para atrás. En un servo motor le dices que se ponga en una posición, desde 0º a 180º en mi caso, y el servo va a esa posición y cuando está en ella se para hasta nueva orden.
+
+En este reto tendremos que hacer que cada segundo cambie de posición el servomotor, que pase de 0º a 90º y después a 180º, con un segundo entre paso y paso.
+
+## Montaje
+El montaje es muy sencillo, solo tiene un servomotor. El cual tiene un positivo y negativo y un puerto de control que va a un pin digital con virgulilla, ya que tiene que (digitalmente) controlar varios números.
 
 <img width="782" height="478" alt="image" src="https://github.com/user-attachments/assets/c964a76b-f61c-47dd-a666-daa4b732a6b7" />
 
